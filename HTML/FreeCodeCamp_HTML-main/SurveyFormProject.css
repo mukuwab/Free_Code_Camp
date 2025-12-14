@@ -1,0 +1,38 @@
+.inline{
+  display:block;
+}
+
+input[type=checkbox]{
+  display:inline;
+
+}
+
+input[name=skills]{
+  text-align: left;
+}
+
+textarea{
+  padding-bottom: 100px;
+}
+
+.options{
+  border: none;
+  padding: none;
+  margin: none;
+  height: 0.5em;
+}
+
+h1{
+  text-align: center;
+}
+
+h1,label,fieldset{
+  font-family: sans-serif;
+} 
+
+input[type=submit]{
+  width: 7em;
+  
+ 
+  
+}
